@@ -21,6 +21,8 @@ public class UIItemInventory : MonoBehaviour
     private PlayerStats stats;
     private UIItemSlot[] inventorySlots;
 
+    int equipmentPage;
+
     private void Start()
     {
         inventorySlots ??= itemsListParent.GetComponentsInChildren<UIItemSlot>();
@@ -30,6 +32,7 @@ public class UIItemInventory : MonoBehaviour
     {
         inventory = FindObjectOfType<PlayerItemsInventory>();
         stats = FindObjectOfType<PlayerStats>();
+        equipmentPage = 0;
         PopulateEquipment();
         PopulateInventory();
         statsText.text = string.Format(statsString.GetLocalizedString(),
@@ -49,10 +52,9 @@ public class UIItemInventory : MonoBehaviour
         {
             throw new ArgumentOutOfRangeException("Too many items in inventory");
         }
-        int i = 0;
-        foreach(ItemInstance item in inventory.Items)
+        for(int i = 0; i<=inventory.Items.Count; i++) 
         {
-            inventorySlots[i].Item = item;
+            inventorySlots[i].Item = inventory.Items[(equipmentPage * inventorySlots.Length) + i];
             inventorySlots[i].OnItemPressed -= EquipItem;
             inventorySlots[i].OnItemPressed += EquipItem;
             i++;
