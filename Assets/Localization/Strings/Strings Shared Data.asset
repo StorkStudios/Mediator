@@ -171,6 +171,10 @@ MonoBehaviour:
     m_Key: give
     m_Metadata:
       m_Items: []
+  - m_Id: 463076040489299968
+    m_Key: inventory_enter
+    m_Metadata:
+      m_Items: []
   m_Metadata:
     m_Items: []
   m_KeyGenerator:

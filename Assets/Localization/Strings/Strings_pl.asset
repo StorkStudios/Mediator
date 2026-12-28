@@ -188,6 +188,10 @@ MonoBehaviour:
     m_Localized: Daj
     m_Metadata:
       m_Items: []
+  - m_Id: 463076040489299968
+    m_Localized: 'Ekwipunek [TAB]'
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []
