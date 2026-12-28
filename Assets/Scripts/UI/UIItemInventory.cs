@@ -11,6 +11,10 @@ public class UIItemInventory : MonoBehaviour
     [SerializeField]
     private GameObject itemsListParent;
     [SerializeField]
+    private Button nextEquipmentPageButton;
+    [SerializeField]
+    private Button previousEquipmentPageButton;
+    [SerializeField]
     private SerializedDictionary<PlayerItem.ItemSlotType, UIItemSlot> equippedSlots;
     [SerializeField]
     private Text statsText;
@@ -21,7 +25,7 @@ public class UIItemInventory : MonoBehaviour
     private PlayerStats stats;
     private UIItemSlot[] inventorySlots;
 
-    int equipmentPage;
+    int equipmentPage = 0;
 
     private void Start()
     {
@@ -32,9 +36,21 @@ public class UIItemInventory : MonoBehaviour
     {
         inventory = FindObjectOfType<PlayerItemsInventory>();
         stats = FindObjectOfType<PlayerStats>();
+        inventorySlots ??= itemsListParent.GetComponentsInChildren<UIItemSlot>();
+
         equipmentPage = 0;
+        previousEquipmentPageButton.interactable = false;
+        if (inventory.Items.Count <= (equipmentPage + 1) * inventorySlots.Length)
+        {
+            nextEquipmentPageButton.interactable = false;
+        }
+        else
+        {
+            nextEquipmentPageButton.interactable = true;
+        }
         PopulateEquipment();
         PopulateInventory();
+
         statsText.text = string.Format(statsString.GetLocalizedString(),
             stats.SprintSpeed,
             stats.MaxStamina,
@@ -50,14 +66,17 @@ public class UIItemInventory : MonoBehaviour
         inventorySlots ??= itemsListParent.GetComponentsInChildren<UIItemSlot>();
         if (inventory.Items.Count > inventorySlots.Length)
         {
-            throw new ArgumentOutOfRangeException("Too many items in inventory");
+            nextEquipmentPageButton.interactable = true;
         }
-        for(int i = 0; i<=inventory.Items.Count; i++) 
+        for (int i = 0; i < inventorySlots.Length; i++)
+        {
+            inventorySlots[i].Item = null;
+        }
+        for (int i = 0; i < inventorySlots.Length && (equipmentPage * inventorySlots.Length) + i < inventory.Items.Count; i++)
         {
             inventorySlots[i].Item = inventory.Items[(equipmentPage * inventorySlots.Length) + i];
             inventorySlots[i].OnItemPressed -= EquipItem;
             inventorySlots[i].OnItemPressed += EquipItem;
-            i++;
         }
     }
 
@@ -89,5 +108,30 @@ public class UIItemInventory : MonoBehaviour
             stats.AdditionalVegetableChance,
             stats.MinigameBonus,
             stats.SenseRange);
+    }
+
+    public void NextEquipmentPage()
+    {
+        inventorySlots ??= itemsListParent.GetComponentsInChildren<UIItemSlot>();
+        equipmentPage++;
+        PopulateInventory();
+
+        previousEquipmentPageButton.interactable = true;
+        if (inventory.Items.Count <= (equipmentPage + 1) * inventorySlots.Length)
+        {
+            nextEquipmentPageButton.interactable = false;
+        }
+    }
+
+    public void PreviousEquipmentPage()
+    {
+        equipmentPage--;
+        PopulateInventory();
+
+        nextEquipmentPageButton.interactable = true;
+        if (equipmentPage == 0)
+        {
+            previousEquipmentPageButton.interactable = false;
+        }
     }
 }
