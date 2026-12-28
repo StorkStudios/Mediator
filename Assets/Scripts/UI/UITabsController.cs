@@ -30,7 +30,7 @@ public class UITabsController : MonoBehaviour
 
     private void InitButtons()
     {
-        foreach(var pair in buttons)
+        foreach (var pair in buttons)
         {
             pair.Value.onClick.AddListener(() => ChangeTab(pair.Key));
         }

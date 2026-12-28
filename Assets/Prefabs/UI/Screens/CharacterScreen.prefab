@@ -37,7 +37,6 @@ RectTransform:
   - {fileID: 6712921437273006917}
   - {fileID: 7414974336648050656}
   m_Father: {fileID: 8000966781605958695}
-  m_RootOrder: -1
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
@@ -101,7 +100,6 @@ RectTransform:
   - {fileID: 1742608576211732406}
   - {fileID: 6453238097197805152}
   m_Father: {fileID: 0}
-  m_RootOrder: -1
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
@@ -151,7 +149,7 @@ PrefabInstance:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Modification:
-    serializedVersion: 2
+    serializedVersion: 3
     m_TransformParent: {fileID: 6453238097197805152}
     m_Modifications:
     - target: {fileID: 1237964866133242354, guid: 3ced5b9481ff39a4c98699cc0ae47361, type: 3}
@@ -237,6 +235,14 @@ PrefabInstance:
     - target: {fileID: 5051400576574673364, guid: 3ced5b9481ff39a4c98699cc0ae47361, type: 3}
       propertyPath: m_Name
       value: MaxStamina
+      objectReference: {fileID: 0}
+    - target: {fileID: 6105660998368794104, guid: 3ced5b9481ff39a4c98699cc0ae47361, type: 3}
+      propertyPath: statsString.m_TableEntryReference.m_KeyId
+      value: 216131026292736
+      objectReference: {fileID: 0}
+    - target: {fileID: 6105660998368794104, guid: 3ced5b9481ff39a4c98699cc0ae47361, type: 3}
+      propertyPath: statsString.m_TableReference.m_TableCollectionName
+      value: GUID:b1e660db31acf9e4499b0ffc2bb3d035
       objectReference: {fileID: 0}
     - target: {fileID: 6962791235255887503, guid: 3ced5b9481ff39a4c98699cc0ae47361, type: 3}
       propertyPath: m_Pivot.x
@@ -343,7 +349,9 @@ PrefabInstance:
       value: Maksymalna kondycja
       objectReference: {fileID: 0}
     m_RemovedComponents: []
+    m_RemovedGameObjects: []
     m_AddedGameObjects: []
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 3ced5b9481ff39a4c98699cc0ae47361, type: 3}
 --- !u!224 &802972151643103171 stripped
 RectTransform:
@@ -355,7 +363,7 @@ PrefabInstance:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Modification:
-    serializedVersion: 2
+    serializedVersion: 3
     m_TransformParent: {fileID: 6453238097197805152}
     m_Modifications:
     - target: {fileID: 1237964866133242354, guid: 3ced5b9481ff39a4c98699cc0ae47361, type: 3}
@@ -445,6 +453,14 @@ PrefabInstance:
     - target: {fileID: 6105660998368794104, guid: 3ced5b9481ff39a4c98699cc0ae47361, type: 3}
       propertyPath: type
       value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 6105660998368794104, guid: 3ced5b9481ff39a4c98699cc0ae47361, type: 3}
+      propertyPath: statsString.m_TableEntryReference.m_KeyId
+      value: 216131026292736
+      objectReference: {fileID: 0}
+    - target: {fileID: 6105660998368794104, guid: 3ced5b9481ff39a4c98699cc0ae47361, type: 3}
+      propertyPath: statsString.m_TableReference.m_TableCollectionName
+      value: GUID:b1e660db31acf9e4499b0ffc2bb3d035
       objectReference: {fileID: 0}
     - target: {fileID: 6962791235255887503, guid: 3ced5b9481ff39a4c98699cc0ae47361, type: 3}
       propertyPath: m_Pivot.x
@@ -551,7 +567,9 @@ PrefabInstance:
       value: Szansa dodatkowego warzywa
       objectReference: {fileID: 0}
     m_RemovedComponents: []
+    m_RemovedGameObjects: []
     m_AddedGameObjects: []
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 3ced5b9481ff39a4c98699cc0ae47361, type: 3}
 --- !u!224 &3630917328417046170 stripped
 RectTransform:
@@ -563,7 +581,7 @@ PrefabInstance:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Modification:
-    serializedVersion: 2
+    serializedVersion: 3
     m_TransformParent: {fileID: 6453238097197805152}
     m_Modifications:
     - target: {fileID: 1237964866133242354, guid: 3ced5b9481ff39a4c98699cc0ae47361, type: 3}
@@ -653,6 +671,14 @@ PrefabInstance:
     - target: {fileID: 6105660998368794104, guid: 3ced5b9481ff39a4c98699cc0ae47361, type: 3}
       propertyPath: type
       value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 6105660998368794104, guid: 3ced5b9481ff39a4c98699cc0ae47361, type: 3}
+      propertyPath: statsString.m_TableEntryReference.m_KeyId
+      value: 216131026292736
+      objectReference: {fileID: 0}
+    - target: {fileID: 6105660998368794104, guid: 3ced5b9481ff39a4c98699cc0ae47361, type: 3}
+      propertyPath: statsString.m_TableReference.m_TableCollectionName
+      value: GUID:b1e660db31acf9e4499b0ffc2bb3d035
       objectReference: {fileID: 0}
     - target: {fileID: 6962791235255887503, guid: 3ced5b9481ff39a4c98699cc0ae47361, type: 3}
       propertyPath: m_Pivot.x
@@ -759,7 +785,9 @@ PrefabInstance:
       value: "Umiej\u0119tno\u015Bci zbierackie"
       objectReference: {fileID: 0}
     m_RemovedComponents: []
+    m_RemovedGameObjects: []
     m_AddedGameObjects: []
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 3ced5b9481ff39a4c98699cc0ae47361, type: 3}
 --- !u!224 &6712921437273006917 stripped
 RectTransform:
@@ -771,7 +799,7 @@ PrefabInstance:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Modification:
-    serializedVersion: 2
+    serializedVersion: 3
     m_TransformParent: {fileID: 8000966781605958695}
     m_Modifications:
     - target: {fileID: 1448717376723768199, guid: 7499596aa01bb554eb4bba46edd88591, type: 3}
@@ -879,7 +907,9 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
+    m_RemovedGameObjects: []
     m_AddedGameObjects: []
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 7499596aa01bb554eb4bba46edd88591, type: 3}
 --- !u!224 &1742608576211732406 stripped
 RectTransform:
@@ -891,7 +921,7 @@ PrefabInstance:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Modification:
-    serializedVersion: 2
+    serializedVersion: 3
     m_TransformParent: {fileID: 6453238097197805152}
     m_Modifications:
     - target: {fileID: 1237964866133242354, guid: 3ced5b9481ff39a4c98699cc0ae47361, type: 3}
@@ -981,6 +1011,14 @@ PrefabInstance:
     - target: {fileID: 6105660998368794104, guid: 3ced5b9481ff39a4c98699cc0ae47361, type: 3}
       propertyPath: type
       value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 6105660998368794104, guid: 3ced5b9481ff39a4c98699cc0ae47361, type: 3}
+      propertyPath: statsString.m_TableEntryReference.m_KeyId
+      value: 216131026292736
+      objectReference: {fileID: 0}
+    - target: {fileID: 6105660998368794104, guid: 3ced5b9481ff39a4c98699cc0ae47361, type: 3}
+      propertyPath: statsString.m_TableReference.m_TableCollectionName
+      value: GUID:b1e660db31acf9e4499b0ffc2bb3d035
       objectReference: {fileID: 0}
     - target: {fileID: 6962791235255887503, guid: 3ced5b9481ff39a4c98699cc0ae47361, type: 3}
       propertyPath: m_Pivot.x
@@ -1087,7 +1125,9 @@ PrefabInstance:
       value: "Szybko\u015B\u0107 biegu"
       objectReference: {fileID: 0}
     m_RemovedComponents: []
+    m_RemovedGameObjects: []
     m_AddedGameObjects: []
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 3ced5b9481ff39a4c98699cc0ae47361, type: 3}
 --- !u!224 &8125579795283472577 stripped
 RectTransform:
@@ -1099,7 +1139,7 @@ PrefabInstance:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Modification:
-    serializedVersion: 2
+    serializedVersion: 3
     m_TransformParent: {fileID: 6453238097197805152}
     m_Modifications:
     - target: {fileID: 1237964866133242354, guid: 3ced5b9481ff39a4c98699cc0ae47361, type: 3}
@@ -1189,6 +1229,14 @@ PrefabInstance:
     - target: {fileID: 6105660998368794104, guid: 3ced5b9481ff39a4c98699cc0ae47361, type: 3}
       propertyPath: type
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6105660998368794104, guid: 3ced5b9481ff39a4c98699cc0ae47361, type: 3}
+      propertyPath: statsString.m_TableEntryReference.m_KeyId
+      value: 216131026292736
+      objectReference: {fileID: 0}
+    - target: {fileID: 6105660998368794104, guid: 3ced5b9481ff39a4c98699cc0ae47361, type: 3}
+      propertyPath: statsString.m_TableReference.m_TableCollectionName
+      value: GUID:b1e660db31acf9e4499b0ffc2bb3d035
       objectReference: {fileID: 0}
     - target: {fileID: 6962791235255887503, guid: 3ced5b9481ff39a4c98699cc0ae47361, type: 3}
       propertyPath: m_Pivot.x
@@ -1295,7 +1343,9 @@ PrefabInstance:
       value: Regeneracja kondycji
       objectReference: {fileID: 0}
     m_RemovedComponents: []
+    m_RemovedGameObjects: []
     m_AddedGameObjects: []
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 3ced5b9481ff39a4c98699cc0ae47361, type: 3}
 --- !u!224 &7859011436072325501 stripped
 RectTransform:
@@ -1307,7 +1357,7 @@ PrefabInstance:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Modification:
-    serializedVersion: 2
+    serializedVersion: 3
     m_TransformParent: {fileID: 6453238097197805152}
     m_Modifications:
     - target: {fileID: 1237964866133242354, guid: 3ced5b9481ff39a4c98699cc0ae47361, type: 3}
@@ -1397,6 +1447,14 @@ PrefabInstance:
     - target: {fileID: 6105660998368794104, guid: 3ced5b9481ff39a4c98699cc0ae47361, type: 3}
       propertyPath: type
       value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 6105660998368794104, guid: 3ced5b9481ff39a4c98699cc0ae47361, type: 3}
+      propertyPath: statsString.m_TableEntryReference.m_KeyId
+      value: 216131026292736
+      objectReference: {fileID: 0}
+    - target: {fileID: 6105660998368794104, guid: 3ced5b9481ff39a4c98699cc0ae47361, type: 3}
+      propertyPath: statsString.m_TableReference.m_TableCollectionName
+      value: GUID:b1e660db31acf9e4499b0ffc2bb3d035
       objectReference: {fileID: 0}
     - target: {fileID: 6962791235255887503, guid: 3ced5b9481ff39a4c98699cc0ae47361, type: 3}
       propertyPath: m_Pivot.x
@@ -1503,7 +1561,9 @@ PrefabInstance:
       value: Koszt skoku
       objectReference: {fileID: 0}
     m_RemovedComponents: []
+    m_RemovedGameObjects: []
     m_AddedGameObjects: []
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 3ced5b9481ff39a4c98699cc0ae47361, type: 3}
 --- !u!224 &7838270132930414440 stripped
 RectTransform:
@@ -1515,7 +1575,7 @@ PrefabInstance:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Modification:
-    serializedVersion: 2
+    serializedVersion: 3
     m_TransformParent: {fileID: 6453238097197805152}
     m_Modifications:
     - target: {fileID: 1237964866133242354, guid: 3ced5b9481ff39a4c98699cc0ae47361, type: 3}
@@ -1605,6 +1665,14 @@ PrefabInstance:
     - target: {fileID: 6105660998368794104, guid: 3ced5b9481ff39a4c98699cc0ae47361, type: 3}
       propertyPath: type
       value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 6105660998368794104, guid: 3ced5b9481ff39a4c98699cc0ae47361, type: 3}
+      propertyPath: statsString.m_TableEntryReference.m_KeyId
+      value: 216131026292736
+      objectReference: {fileID: 0}
+    - target: {fileID: 6105660998368794104, guid: 3ced5b9481ff39a4c98699cc0ae47361, type: 3}
+      propertyPath: statsString.m_TableReference.m_TableCollectionName
+      value: GUID:b1e660db31acf9e4499b0ffc2bb3d035
       objectReference: {fileID: 0}
     - target: {fileID: 6962791235255887503, guid: 3ced5b9481ff39a4c98699cc0ae47361, type: 3}
       propertyPath: m_Pivot.x
@@ -1711,7 +1779,9 @@ PrefabInstance:
       value: "Zasi\u0119g warzywnego zmys\u0142u"
       objectReference: {fileID: 0}
     m_RemovedComponents: []
+    m_RemovedGameObjects: []
     m_AddedGameObjects: []
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 3ced5b9481ff39a4c98699cc0ae47361, type: 3}
 --- !u!224 &7414974336648050656 stripped
 RectTransform:

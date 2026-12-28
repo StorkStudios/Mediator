@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using Unity.VisualScripting.Antlr3.Runtime.Tree;
 using UnityEngine;
 using UnityEngine.UI;
+using UnityEngine.Localization;
 
 public class UISkillPanel : MonoBehaviour
 {
@@ -12,6 +13,12 @@ public class UISkillPanel : MonoBehaviour
     private Button levelUp;
     [SerializeField]
     private PlayerTree.Choice type;
+    [SerializeField]
+    private Text statsText;
+    [SerializeField]
+    private LocalizedString statsString;
+
+    private PlayerStats stats;
 
     private void Awake()
     {
@@ -20,6 +27,7 @@ public class UISkillPanel : MonoBehaviour
 
     private void OnEnable()
     {
+        stats = FindObjectOfType<PlayerStats>();
         level.text = FindObjectOfType<PlayerTree>().Levels[type].ToString();
     }
 
@@ -29,5 +37,14 @@ public class UISkillPanel : MonoBehaviour
         tree.TryToLevelUp(type);
         level.text = tree.Levels[type].ToString();
         UIExperience.Instance.UpdatePoints();
+
+        statsText.text = string.Format(statsString.GetLocalizedString(),
+            stats.SprintSpeed,
+            stats.MaxStamina,
+            stats.StaminaRegen,
+            stats.JumpCost,
+            stats.AdditionalVegetableChance,
+            stats.MinigameBonus,
+            stats.SenseRange);
     }
 }
