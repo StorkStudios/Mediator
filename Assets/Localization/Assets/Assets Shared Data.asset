@@ -19,6 +19,10 @@ MonoBehaviour:
     m_Key: flag
     m_Metadata:
       m_Items: []
+  - m_Id: 462804952589004800
+    m_Key: Logo
+    m_Metadata:
+      m_Items: []
   m_Metadata:
     m_Items:
     - rid: 3583797268453261369
@@ -36,6 +40,10 @@ MonoBehaviour:
       data:
         m_Entries:
         - m_KeyId: 367195328512
+          m_TableCodes:
+          - pl
+          - en
+        - m_KeyId: 462804952589004800
           m_TableCodes:
           - pl
           - en

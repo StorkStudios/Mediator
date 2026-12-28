@@ -13,8 +13,6 @@ MonoBehaviour:
   m_Name: Localization-Assets-English (en)
   m_EditorClassIdentifier: 
   m_GroupName: Localization-Assets-English (en)
-  m_Data:
-    m_SerializedData: []
   m_GUID: 087183d74792aae4aae4afd0e116c46f
   m_SerializeEntries:
   - m_GUID: 2cd03504fa56e4d418fc68ab2f8c95db
@@ -22,6 +20,13 @@ MonoBehaviour:
     m_ReadOnly: 1
     m_SerializedLabels:
     - Locale-en
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cbc1b5c4d2cf09942a647bf787d323b1
+    m_Address: LogoAng
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+    FlaggedDuringContentUpdateRestriction: 0
   m_ReadOnly: 1
   m_Settings: {fileID: 11400000, guid: 5eccc51a5842865438a6394d1dad7477, type: 2}
   m_SchemaSet:
